@@ -1,0 +1,90 @@
+div.main-section{
+    max-width: 960px;
+    width: 100%;
+    margin: 12px auto;
+}
+div.main-section div.header-text{
+    display: flex;
+    justify-content: center;
+}
+div.main-section div.header-text h1{
+    font-size: 32px;
+    font-weight: 900;
+}
+div.main-section div.filter{
+    width: 100%;
+    padding: 12px;
+    display: flex;
+    justify-content: space-evenly;
+}
+div.main-section div.filter a{
+    text-decoration: none;
+    text-transform: uppercase;
+}
+div.main-section > div.product-container{
+    padding: 6px;
+    width: 100%;
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(4, 1fr);
+}
+div.main-section > div.product-container div.card{
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    border-radius: 12px;
+}
+div.main-section > div.product-container div.card img{
+    height: 100%;
+    width: 100%;
+    border-radius: 12px;
+}
+div.main-section > div.product-container div.card div.card-text{
+    position: absolute;
+    bottom: 0;
+    border-radius: 12px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 100%;
+    height: 0;
+    opacity: 0;
+    transition: 1s;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+div.main-section > div.product-container div.card:hover > div.card-text{
+    height: 80px;
+    opacity: 1;
+    z-index: 999;
+}
+/* responsiveness tablet and mobile */
+@media (max-width: 768px){
+    div.main-section > div.product-container{
+    padding: 8px;
+    gap: 6px;
+    grid-template-columns: repeat(3, 1fr);
+}
+div.card h1{
+    font-size: 24px;
+}
+}
+@media (max-width: 500px){
+div.main-section > div.product-container{
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+div.main-section > div.product-container div.card{
+    height: 370px;
+    border-radius: 9px;
+}
+div.card h1{
+    font-size: 20px;
+}
+}

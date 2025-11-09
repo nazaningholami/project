@@ -1,0 +1,83 @@
+section.feature{
+    margin: 20px auto;
+    width: 100%;
+    max-width: 960px;
+    
+}
+div.feature-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+div.card-container{
+    width: 100%;
+    margin: 13px 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+div.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+div.card div.desc{
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+div.card div.desc div.price{
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    /* justify-content: space-between; */
+
+}
+div.card h1{
+    font-size: 18px;
+}
+div.card img{
+    height: 240px;
+}
+div.price> span.second-spen{
+position: relative;
+text-align: right;
+}
+div.price>span.second-spen::before{
+    content: "";
+    height: 100%;
+    width: 2px;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+div.btn-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+div.btn-container> button{
+padding: 8px 15px;
+border: 1px solid black;
+color: black;
+font-size: 18px;
+
+}
+@media (max-width: 768px){
+div.card-container{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+}
+
+@media (max-width: 500px){
+div.card-container{
+    padding: 6px;
+    grid-template-columns: 1fr;
+    gap: 5px;
+}
+}
